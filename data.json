@@ -30729,13 +30729,13 @@
         },
         {
           "id": "1268",
-          "sex": "M",
+          "sex": "F",
           "genotype": "",
           "condition": "healthy"
         },
         {
           "id": "1269",
-          "sex": "M",
+          "sex": "F",
           "genotype": "",
           "condition": "healthy"
         },
@@ -30754,100 +30754,103 @@
             "1265": {
               "reward": "",
               "trials": [
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
+                "L",
+                "R",
+                "L",
+                "R",
+                "L",
+                "L",
+                "L",
                 ""
               ],
-              "weight": "",
+              "weight": "30.27",
               "notes": "",
               "reversal": false
             },
             "1268": {
               "reward": "",
               "trials": [
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
+                "R",
+                "R",
+                "R",
+                "R",
+                "L",
+                "L",
+                "R",
                 ""
               ],
-              "weight": "",
+              "weight": "33.95",
               "notes": "",
               "reversal": false
             },
             "1269": {
               "reward": "",
               "trials": [
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
+                "L",
+                "R",
+                "L",
+                "R",
+                "R",
+                "R",
+                "R",
                 ""
               ],
-              "weight": "",
+              "weight": "32.08",
               "notes": "",
               "reversal": false
             },
             "1521": {
               "reward": "",
               "trials": [
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
+                "L",
+                "R",
+                "L",
+                "L",
+                "R",
+                "L",
+                "L",
                 ""
               ],
-              "weight": "",
+              "weight": "31.36",
               "notes": "",
               "reversal": false
             },
             "1522": {
               "reward": "",
               "trials": [
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                ""
+                "L",
+                "R",
+                "L",
+                "L",
+                "R",
+                "L",
+                "R",
+                "R",
+                "L"
               ],
-              "weight": "",
+              "weight": "33.95",
               "notes": "",
               "reversal": false
             },
             "1523": {
               "reward": "",
               "trials": [
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                ""
+                "L",
+                "R",
+                "L",
+                "R",
+                "R",
+                "L",
+                "L",
+                "R",
+                "R"
               ],
-              "weight": "",
+              "weight": "37.81",
               "notes": "",
               "reversal": false
             }
-          }
+          },
+          "locked": true
         }
       ]
     }
