@@ -30802,6 +30802,109 @@
             }
           },
           "locked": true
+        },
+        {
+          "day": 2,
+          "date": "2026-12-10",
+          "trials": {
+            "1267": {
+              "reward": "L",
+              "trials": [
+                "L",
+                "R",
+                "L",
+                "L",
+                "L",
+                "L",
+                "L",
+                "L"
+              ],
+              "weight": "26.81",
+              "notes": "",
+              "reversal": false
+            },
+            "1284": {
+              "reward": "R",
+              "trials": [
+                "R",
+                "L",
+                "R",
+                "L",
+                "L",
+                "L",
+                "R",
+                "R"
+              ],
+              "weight": "19.85",
+              "notes": "",
+              "reversal": false
+            },
+            "1377": {
+              "reward": "R",
+              "trials": [
+                "R",
+                "L",
+                "L",
+                "R",
+                "R",
+                "R",
+                "R",
+                "R"
+              ],
+              "weight": "17.79",
+              "notes": "",
+              "reversal": false
+            },
+            "1378": {
+              "reward": "L",
+              "trials": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              "weight": "18.24",
+              "notes": "Moribund (shaky and cold).",
+              "reversal": false
+            },
+            "1474": {
+              "reward": "R",
+              "trials": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              "weight": "23.09",
+              "notes": "Moribund (shaky and cold).",
+              "reversal": false
+            },
+            "1477": {
+              "reward": "R",
+              "trials": [
+                "L",
+                "L",
+                "L",
+                "R",
+                "L",
+                "R",
+                "L",
+                "L"
+              ],
+              "weight": "18.54",
+              "notes": "",
+              "reversal": false
+            }
+          },
+          "locked": true
         }
       ]
     },
