@@ -30954,6 +30954,109 @@
             }
           },
           "locked": true
+        },
+        {
+          "day": 1,
+          "date": "2026-12-09",
+          "trials": {
+            "1265": {
+              "reward": "R",
+              "trials": [
+                "R",
+                "R",
+                "R",
+                "R",
+                "R",
+                "R",
+                "R",
+                "R"
+              ],
+              "weight": "27.03",
+              "notes": "",
+              "reversal": false
+            },
+            "1268": {
+              "reward": "L",
+              "trials": [
+                "R",
+                "L",
+                "R",
+                "L",
+                "L",
+                "R",
+                "R",
+                "R"
+              ],
+              "weight": "32.68",
+              "notes": "",
+              "reversal": false
+            },
+            "1269": {
+              "reward": "L",
+              "trials": [
+                "L",
+                "R",
+                "R",
+                "L",
+                "R",
+                "L",
+                "L",
+                "R"
+              ],
+              "weight": "30.23",
+              "notes": "",
+              "reversal": false
+            },
+            "1521": {
+              "reward": "R",
+              "trials": [
+                "L",
+                "L",
+                "L",
+                "L",
+                "L",
+                "L",
+                "R",
+                "L"
+              ],
+              "weight": "31.98",
+              "notes": "",
+              "reversal": false
+            },
+            "1522": {
+              "reward": "R",
+              "trials": [
+                "R",
+                "R",
+                "L",
+                "R",
+                "R",
+                "L",
+                "R",
+                "R"
+              ],
+              "weight": "32.92",
+              "notes": "",
+              "reversal": false
+            },
+            "1523": {
+              "reward": "L",
+              "trials": [
+                "R",
+                "R",
+                "L",
+                "L",
+                "R",
+                "R",
+                "R",
+                "R"
+              ],
+              "weight": "33.22",
+              "notes": "",
+              "reversal": false
+            }
+          },
+          "locked": true
         }
       ]
     }
