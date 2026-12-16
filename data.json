@@ -31682,100 +31682,102 @@
             "1548": {
               "reward": "",
               "trials": [
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                ""
+                "R",
+                "L",
+                "L",
+                "R",
+                "R",
+                "L",
+                "R",
+                "R"
               ],
-              "weight": "",
+              "weight": "26.11",
               "notes": "",
               "reversal": false
             },
             "1781": {
               "reward": "",
               "trials": [
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                ""
+                "R",
+                "R",
+                "L",
+                "R",
+                "L",
+                "L",
+                "L",
+                "L"
               ],
-              "weight": "",
+              "weight": "24.94",
               "notes": "",
               "reversal": false
             },
             "1871": {
               "reward": "",
               "trials": [
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
+                "L",
+                "L",
+                "L",
+                "R",
+                "L",
+                "L",
                 "",
                 ""
               ],
-              "weight": "",
+              "weight": "18.69",
               "notes": "",
               "reversal": false
             },
             "1872": {
               "reward": "",
               "trials": [
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                ""
+                "L",
+                "L",
+                "L",
+                "L",
+                "R",
+                "R",
+                "R",
+                "R",
+                "L"
               ],
-              "weight": "",
+              "weight": "23.81",
               "notes": "",
               "reversal": false
             },
             "1898": {
               "reward": "",
               "trials": [
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
+                "L",
+                "R",
+                "R",
+                "L",
+                "L",
+                "L",
+                "L",
                 ""
               ],
-              "weight": "",
+              "weight": "30.83",
               "notes": "",
               "reversal": false
             },
             "1910": {
               "reward": "",
               "trials": [
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                "",
-                ""
+                "R",
+                "L",
+                "L",
+                "L",
+                "R",
+                "L",
+                "R",
+                "L"
               ],
-              "weight": "",
+              "weight": "22.75",
               "notes": "",
               "reversal": false
             }
-          }
+          },
+          "locked": true
         }
       ]
     }
