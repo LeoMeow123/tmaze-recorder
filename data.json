@@ -33117,6 +33117,109 @@
             }
           },
           "locked": true
+        },
+        {
+          "day": 7,
+          "date": "2026-12-22",
+          "trials": {
+            "1548": {
+              "reward": "L",
+              "trials": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              "weight": "",
+              "notes": "",
+              "reversal": false
+            },
+            "1781": {
+              "reward": "R",
+              "trials": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              "weight": "",
+              "notes": "",
+              "reversal": false
+            },
+            "1871": {
+              "reward": "R",
+              "trials": [
+                "L",
+                "U",
+                "L",
+                "L",
+                "R",
+                "R",
+                "L",
+                "R"
+              ],
+              "weight": "18.89",
+              "notes": "",
+              "reversal": false
+            },
+            "1872": {
+              "reward": "R",
+              "trials": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              "weight": "",
+              "notes": "",
+              "reversal": false
+            },
+            "1898": {
+              "reward": "R",
+              "trials": [
+                "L",
+                "L",
+                "L",
+                "L",
+                "R",
+                "L",
+                "L",
+                "L"
+              ],
+              "weight": "29.68",
+              "notes": "",
+              "reversal": false
+            },
+            "1910": {
+              "reward": "R",
+              "trials": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              "weight": "",
+              "notes": "",
+              "reversal": false
+            }
+          },
+          "locked": true
         }
       ]
     }
