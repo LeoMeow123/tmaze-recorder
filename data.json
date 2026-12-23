@@ -32041,10 +32041,12 @@
           }
         },
         {
-          "day": 5,
           "date": "2026-12-20",
+          "locked": true,
+          "day": 5,
           "trials": {
             "1549": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "R",
@@ -32057,10 +32059,10 @@
                 "R"
               ],
               "weight": "35.22",
-              "notes": "",
               "reversal": false
             },
             "1877": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "",
@@ -32073,10 +32075,10 @@
                 ""
               ],
               "weight": "",
-              "notes": "",
               "reversal": false
             },
             "1878": {
+              "notes": "",
               "reward": "L",
               "trials": [
                 "L",
@@ -32089,10 +32091,10 @@
                 "R"
               ],
               "weight": "31.73",
-              "notes": "",
               "reversal": false
             },
             "1909": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "L",
@@ -32105,10 +32107,10 @@
                 "L"
               ],
               "weight": "31.68",
-              "notes": "",
               "reversal": false
             },
             "2031": {
+              "notes": "",
               "reward": "L",
               "trials": [
                 "",
@@ -32121,10 +32123,10 @@
                 ""
               ],
               "weight": "",
-              "notes": "",
               "reversal": false
             },
             "2032": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "L",
@@ -32137,17 +32139,17 @@
                 "L"
               ],
               "weight": "25.18",
-              "notes": "",
               "reversal": false
             }
-          },
-          "locked": true
+          }
         },
         {
-          "day": 6,
           "date": "2026-12-21",
+          "locked": true,
+          "day": 6,
           "trials": {
             "1549": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "L",
@@ -32160,10 +32162,10 @@
                 "R"
               ],
               "weight": "35.32",
-              "notes": "",
               "reversal": false
             },
             "1877": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "",
@@ -32176,10 +32178,10 @@
                 ""
               ],
               "weight": "",
-              "notes": "",
               "reversal": false
             },
             "1878": {
+              "notes": "",
               "reward": "L",
               "trials": [
                 "L",
@@ -32192,10 +32194,10 @@
                 "L"
               ],
               "weight": "30.96",
-              "notes": "",
               "reversal": false
             },
             "1909": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "L",
@@ -32208,10 +32210,10 @@
                 "R"
               ],
               "weight": "31.77",
-              "notes": "",
               "reversal": false
             },
             "2031": {
+              "notes": "",
               "reward": "L",
               "trials": [
                 "",
@@ -32224,10 +32226,10 @@
                 ""
               ],
               "weight": "",
-              "notes": "",
               "reversal": false
             },
             "2032": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "R",
@@ -32240,17 +32242,17 @@
                 "L"
               ],
               "weight": "25.44",
-              "notes": "",
               "reversal": false
             }
-          },
-          "locked": true
+          }
         },
         {
-          "day": 7,
           "date": "2026-12-22",
+          "locked": true,
+          "day": 7,
           "trials": {
             "1549": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "R",
@@ -32263,10 +32265,10 @@
                 "R"
               ],
               "weight": "35.08",
-              "notes": "",
               "reversal": false
             },
             "1877": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "",
@@ -32279,10 +32281,10 @@
                 ""
               ],
               "weight": "",
-              "notes": "",
               "reversal": false
             },
             "1878": {
+              "notes": "",
               "reward": "L",
               "trials": [
                 "L",
@@ -32295,10 +32297,10 @@
                 "R"
               ],
               "weight": "31.04",
-              "notes": "",
               "reversal": false
             },
             "1909": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "L",
@@ -32311,10 +32313,10 @@
                 "L"
               ],
               "weight": "31.35",
-              "notes": "",
               "reversal": false
             },
             "2031": {
+              "notes": "",
               "reward": "L",
               "trials": [
                 "",
@@ -32327,10 +32329,10 @@
                 ""
               ],
               "weight": "",
-              "notes": "",
               "reversal": false
             },
             "2032": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "R",
@@ -32343,17 +32345,17 @@
                 "R"
               ],
               "weight": "25.47",
-              "notes": "",
               "reversal": false
             }
-          },
-          "locked": true
+          }
         },
         {
-          "day": 8,
           "date": "2026-12-23",
+          "locked": true,
+          "day": 8,
           "trials": {
             "1549": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "R",
@@ -32366,10 +32368,10 @@
                 "R"
               ],
               "weight": "34.74",
-              "notes": "",
               "reversal": false
             },
             "1877": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "",
@@ -32382,10 +32384,10 @@
                 ""
               ],
               "weight": "",
-              "notes": "",
               "reversal": false
             },
             "1878": {
+              "notes": "",
               "reward": "L",
               "trials": [
                 "",
@@ -32398,10 +32400,10 @@
                 ""
               ],
               "weight": "",
-              "notes": "",
               "reversal": false
             },
             "1909": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "L",
@@ -32414,10 +32416,10 @@
                 "L"
               ],
               "weight": "31.80",
-              "notes": "",
               "reversal": false
             },
             "2031": {
+              "notes": "",
               "reward": "L",
               "trials": [
                 "",
@@ -32430,10 +32432,10 @@
                 ""
               ],
               "weight": "",
-              "notes": "",
               "reversal": false
             },
             "2032": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "R",
@@ -32446,11 +32448,9 @@
                 "L"
               ],
               "weight": "25.62",
-              "notes": "",
               "reversal": false
             }
-          },
-          "locked": true
+          }
         }
       ]
     },
@@ -33016,10 +33016,12 @@
           }
         },
         {
-          "day": 5,
           "date": "2026-12-20",
+          "locked": true,
+          "day": 5,
           "trials": {
             "1548": {
+              "notes": "",
               "reward": "L",
               "trials": [
                 "",
@@ -33032,10 +33034,10 @@
                 ""
               ],
               "weight": "",
-              "notes": "",
               "reversal": false
             },
             "1781": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "",
@@ -33048,10 +33050,10 @@
                 ""
               ],
               "weight": "",
-              "notes": "",
               "reversal": false
             },
             "1871": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "L",
@@ -33064,10 +33066,10 @@
                 "L"
               ],
               "weight": "18.55",
-              "notes": "",
               "reversal": false
             },
             "1872": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "",
@@ -33080,10 +33082,10 @@
                 ""
               ],
               "weight": "",
-              "notes": "",
               "reversal": false
             },
             "1898": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "L",
@@ -33096,10 +33098,10 @@
                 "L"
               ],
               "weight": "29.87",
-              "notes": "",
               "reversal": false
             },
             "1910": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "",
@@ -33112,17 +33114,17 @@
                 ""
               ],
               "weight": "",
-              "notes": "",
               "reversal": false
             }
-          },
-          "locked": true
+          }
         },
         {
-          "day": 6,
           "date": "2026-12-21",
+          "locked": true,
+          "day": 6,
           "trials": {
             "1548": {
+              "notes": "",
               "reward": "L",
               "trials": [
                 "",
@@ -33135,10 +33137,10 @@
                 ""
               ],
               "weight": "",
-              "notes": "",
               "reversal": false
             },
             "1781": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "",
@@ -33151,10 +33153,10 @@
                 ""
               ],
               "weight": "",
-              "notes": "",
               "reversal": false
             },
             "1871": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "L",
@@ -33167,10 +33169,10 @@
                 "R"
               ],
               "weight": "18.77",
-              "notes": "",
               "reversal": false
             },
             "1872": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "",
@@ -33183,10 +33185,10 @@
                 ""
               ],
               "weight": "",
-              "notes": "",
               "reversal": false
             },
             "1898": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "L",
@@ -33199,10 +33201,10 @@
                 "R"
               ],
               "weight": "30.11",
-              "notes": "",
               "reversal": false
             },
             "1910": {
+              "notes": "",
               "reward": "R",
               "trials": [
                 "",
@@ -33215,15 +33217,116 @@
                 ""
               ],
               "weight": "",
-              "notes": "",
               "reversal": false
             }
-          },
-          "locked": true
+          }
         },
         {
-          "day": 7,
           "date": "2026-12-22",
+          "locked": true,
+          "day": 7,
+          "trials": {
+            "1548": {
+              "notes": "",
+              "reward": "L",
+              "trials": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              "weight": "",
+              "reversal": false
+            },
+            "1781": {
+              "notes": "",
+              "reward": "R",
+              "trials": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              "weight": "",
+              "reversal": false
+            },
+            "1871": {
+              "notes": "",
+              "reward": "R",
+              "trials": [
+                "L",
+                "U",
+                "L",
+                "L",
+                "R",
+                "R",
+                "L",
+                "R"
+              ],
+              "weight": "18.89",
+              "reversal": false
+            },
+            "1872": {
+              "notes": "",
+              "reward": "R",
+              "trials": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              "weight": "",
+              "reversal": false
+            },
+            "1898": {
+              "notes": "",
+              "reward": "R",
+              "trials": [
+                "L",
+                "L",
+                "L",
+                "L",
+                "R",
+                "L",
+                "L",
+                "L"
+              ],
+              "weight": "29.68",
+              "reversal": false
+            },
+            "1910": {
+              "notes": "",
+              "reward": "R",
+              "trials": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              "weight": "",
+              "reversal": false
+            }
+          }
+        },
+        {
+          "day": 8,
+          "date": "2026-12-23",
           "trials": {
             "1548": {
               "reward": "L",
@@ -33261,16 +33364,16 @@
               "reward": "R",
               "trials": [
                 "L",
-                "U",
+                "R",
                 "L",
+                "R",
                 "L",
                 "R",
                 "R",
-                "L",
-                "R"
+                "L"
               ],
-              "weight": "18.89",
-              "notes": "",
+              "weight": "19.13",
+              "notes": " nlot walkimg much",
               "reversal": false
             },
             "1872": {
@@ -33296,12 +33399,12 @@
                 "L",
                 "L",
                 "L",
-                "R",
+                "L",
                 "L",
                 "L",
                 "L"
               ],
-              "weight": "29.68",
+              "weight": "29.54",
               "notes": "",
               "reversal": false
             },
